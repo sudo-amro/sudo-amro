@@ -45,8 +45,12 @@
 
 ## 📊 GitHub Stats
 
-[![GitHub Stats](https://www.readmecodegen.com/api/github-stats/svg?username=sudo-amro)](https://www.readmecodegen.com/custom-github-card-generator)
-
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=sudo-amro&show_icons=true&include_all_commits=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=303030&border_radius=10&hide_title=true&show=prs_merged"
+    alt="sudo-amro's GitHub statistics"
+  />
+</p>
 ---
 
 ## 🏆 Achievements
