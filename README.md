@@ -11,7 +11,7 @@
 [![Website](https://img.shields.io/badge/🌍%20Website-1f6feb?style=for-the-badge)](https://amro.int.yt)
 [![Donate](https://img.shields.io/badge/❤️%20Donate-EA4AAA?style=for-the-badge)](https://donate.amro.int.yt)
 [![Email](https://img.shields.io/badge/📧%20Email-555555?style=for-the-badge)](mailto:contact@amro.int.yt)
-[![Discord](https://img.shields.io/badge/💬%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](print'coming soon')
+[![Discord Server](https://img.shields.io/badge/💬%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/p4yuMzAKAA)
 
 </div>
 
@@ -53,15 +53,7 @@
 </p>
 
 
-## 🏆 Achievements
 
-<p align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=sudo-amro&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-</p>
-
----
 
 ## My Channels
 
